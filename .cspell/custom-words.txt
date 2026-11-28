@@ -134,3 +134,14 @@ restrictable
 DNSSEC
 Datasource
 fqdns
+emnapi
+libvips
+riscv
+linuxmusl
+rtsao
+tinyglobby
+dunder
+colour
+libc
+webcontainers
+fdir

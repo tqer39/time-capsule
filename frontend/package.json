@@ -26,7 +26,8 @@
   },
   "pnpm": {
     "overrides": {
-      "next>postcss": "^8.5.23"
+      "next>postcss": "^8.5.23",
+      "@typescript-eslint/typescript-estree>minimatch": "11.0.8"
     }
   }
 }

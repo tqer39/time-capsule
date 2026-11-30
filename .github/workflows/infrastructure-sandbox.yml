@@ -113,10 +113,13 @@ jobs:
             "${{ github.event.pull_request.number }}" \
             "${{ secrets.GITHUB_TOKEN }}"
 
-  workflow-result-infrastructure:
+  # main の ruleset が必須にしているチェック名に合わせる。
+  # このワークフローは paths で絞らないので、どの PR でも必ず結果が出る。
+  workflow-result:
     runs-on: ubuntu-latest
     timeout-minutes: 5
-    needs: [terraform]
+    # set-matrix が失敗すると terraform は skipped になるので、両方を見る。
+    needs: [set-matrix, terraform]
     if: always()
     steps:
       - name: Failure

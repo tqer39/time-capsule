@@ -26,13 +26,13 @@ runs:
 
     - name: Cache plugin dir
       id: cache-tflint
-      uses: actions/cache@v4.2.0
+      uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
       with:
         path: ~/.tflint.d/plugins
         key: ${{ runner.os }}-tflint-${{ hashFiles('.tflint.hcl') }}
 
     - name: Setup TFLint
-      uses: terraform-linters/setup-tflint@v4.0.0
+      uses: terraform-linters/setup-tflint@90f302c255ef959cbfb4bd10581afecdb7ece3e6 # v4.1.1
       with:
         tflint_version: latest
 
@@ -52,7 +52,7 @@ runs:
       shell: bash
 
     - name: Checkov
-      uses: bridgecrewio/checkov-action@v12.1571.0
+      uses: bridgecrewio/checkov-action@b17b606d6ec72bb8ba5721ad5b7e340b80a9fc39 # v12.3142.0
       with:
         framework: terraform
         output_format: cli

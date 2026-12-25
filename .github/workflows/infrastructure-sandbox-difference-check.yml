@@ -23,7 +23,7 @@ jobs:
       matrix: ${{ steps.set-matrix.outputs.matrix }}
     steps:
       - name: Checkout source code
-        uses: actions/checkout@v4
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
 
       - name: Set Matrix
         id: set-matrix
@@ -46,7 +46,7 @@ jobs:
       pull-requests: write # For bobheadxi/deployments
     steps:
       - name: Checkout source code
-        uses: actions/checkout@v4
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
 
       - name: AWS Credential
         id: aws-credential
